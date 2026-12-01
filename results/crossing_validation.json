@@ -1,0 +1,87 @@
+{
+  "status": "PASS",
+  "method": "integer subset products and exact cross multiplication",
+  "alphabet": [
+    0,
+    1,
+    2,
+    4
+  ],
+  "same_length_vector_lengths": [
+    2,
+    7
+  ],
+  "same_length_cases": 61876,
+  "same_length_strict_premise_cases": 23047,
+  "same_length_sharp_boundary_cases_k_equals_h": 20626,
+  "insertion_total_lengths": [
+    3,
+    8
+  ],
+  "insertion_cases": 22406,
+  "insertion_sharp_boundary_cases_a_equals_n_minus_one": 6566,
+  "sharpness_counterexamples": [
+    {
+      "n": 3,
+      "high_count": 1,
+      "positive_lower_mean_numerator": 1,
+      "positive_lower_mean_denominator": 6
+    },
+    {
+      "n": 4,
+      "high_count": 2,
+      "positive_lower_mean_numerator": 1,
+      "positive_lower_mean_denominator": 10
+    },
+    {
+      "n": 5,
+      "high_count": 3,
+      "positive_lower_mean_numerator": 1,
+      "positive_lower_mean_denominator": 15
+    },
+    {
+      "n": 6,
+      "high_count": 4,
+      "positive_lower_mean_numerator": 1,
+      "positive_lower_mean_denominator": 21
+    },
+    {
+      "n": 7,
+      "high_count": 5,
+      "positive_lower_mean_numerator": 1,
+      "positive_lower_mean_denominator": 28
+    },
+    {
+      "n": 8,
+      "high_count": 6,
+      "positive_lower_mean_numerator": 1,
+      "positive_lower_mean_denominator": 36
+    },
+    {
+      "n": 9,
+      "high_count": 7,
+      "positive_lower_mean_numerator": 1,
+      "positive_lower_mean_denominator": 45
+    },
+    {
+      "n": 10,
+      "high_count": 8,
+      "positive_lower_mean_numerator": 1,
+      "positive_lower_mean_denominator": 55
+    },
+    {
+      "n": 11,
+      "high_count": 9,
+      "positive_lower_mean_numerator": 1,
+      "positive_lower_mean_denominator": 66
+    },
+    {
+      "n": 12,
+      "high_count": 10,
+      "positive_lower_mean_numerator": 1,
+      "positive_lower_mean_denominator": 78
+    }
+  ],
+  "script_sha256": "eafb5fcc12cd60bff0418dce85d8f9383120f49f830dbe0f6d6fe9aff6bbc909",
+  "scope": "finite independent implementation checks; universal proof is in manuscript"
+}

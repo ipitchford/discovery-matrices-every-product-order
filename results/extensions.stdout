@@ -1,0 +1,9 @@
+{"status": "PASS", "failures": []}
+theorem_5_1_persistence {'census_lists': 1281, 'random_lists': 400, 'row_column_quadruples': 757898, 'violations': 0}
+algorithm_vs_subset_closure {'entries': 24864, 'mismatched_rows': 0}
+gap2_evidence {'mixtures': ['U1+U3', 'U1+U2+U3', 'U2+U4', '1+5U1+U3', 'U1+U3/20'], 'row_column_quadruples': 156729, 'violations': 0, 'status': 'evidence only, not a theorem'}
+section_6_chord {'gap_configurations': 5907, 'two_valued_insertions': 2961, 'negative_G': 0, 'status': 'evidence only, not a theorem', 'control_without_gap_cases': 5907, 'control_negative_G': 611, 'one_crossing_example': {'x': ['30', '80/3', '10', '1/15', '0'], 'y': ['27', '24', '9', '7/150', '0'], '3*theta4+1-4*theta3': '-13755811/36410000'}}
+counterexample rightmost minimisers {4: 4, 5: 3}
+three-order mixtures fail {'(9U1+U2/1000+U4)/10': True, '(9U1+U2/100+U3/100+U4)/10': True}
+negative control {'rows_checked': 3012, 'rows_disagreeing': 1379}
+theorem 3.4 regime {'cases': 20000, 'violations': 0, 'scope': 'zeros allowed, upper block a <= n-2, U_n(S) > 0, n = 3..6'}

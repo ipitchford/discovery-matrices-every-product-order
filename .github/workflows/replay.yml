@@ -1,0 +1,59 @@
+# SPDX-License-Identifier: MIT
+name: Replay
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+env:
+  PYTHONDONTWRITEBYTECODE: "1"
+jobs:
+  exact:
+    name: Manifest; every exact check under python -O; negative controls (blocking)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check MANIFEST.sha256
+        run: sha256sum -c MANIFEST.sha256
+      - name: Run run_checks.sh in a fresh copy and compare with the shipped outputs
+        run: |
+          D="$RUNNER_TEMP/pkg"; mkdir -p "$D/results"; cp -R code "$D/"; cd "$D"
+          python3 -c 'import sys; print(sys.version)'
+          PY=python3 sh code/run_checks.sh | tee run_checks.out
+          grep -qx "ALL EXACT CHECKS PASSED" run_checks.out
+          # Exact outputs (Fractions and integers) compare exactly; only the run-time field "elapsed_seconds" is excluded.
+          G="$GITHUB_WORKSPACE/results"
+          for f in crossing_validation.json boundary_validation.txt; do cmp "$G/$f" "results/$f"; done
+          for f in validation.json validation.stdout validation_cardinality.json validation_cardinality.stdout extensions.json extensions.stdout; do
+            diff <(grep -v '"elapsed_seconds"' "$G/$f") <(grep -v '"elapsed_seconds"' "results/$f")
+          done
+          echo "all exact outputs match"
+      - name: Working tree unchanged
+        run: test -z "$(git status --porcelain)"
+  benchmarks:
+    name: Benchmark evaluation counts (non-blocking; floating-point inputs, timings not compared)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Rerun both benchmarks and compare counts
+        run: |
+          D="$RUNNER_TEMP/bench"; mkdir -p "$D"; cp -R code "$D/"; cd "$D"
+          python3 -E -s -B -O code/benchmark.py --output benchmark.json > /dev/null
+          python3 -E -s -B -O code/benchmark_cardinality.py --output benchmark_cardinality.json > /dev/null
+          python3 -I - "$GITHUB_WORKSPACE/results" . <<'PY'
+          import json, sys
+          g, o = sys.argv[1:3]
+          for n in ['benchmark', 'benchmark_cardinality']:
+              a = [{k: v for k, v in r.items() if k != 'seconds'} for r in json.load(open(f'{g}/{n}.json'))['records']]
+              b = [{k: v for k, v in r.items() if k != 'seconds'} for r in json.load(open(f'{o}/{n}.json'))['records']]
+              if a != b: sys.exit(f'{n} counts differ')
+          print('benchmark counts match')
+          PY

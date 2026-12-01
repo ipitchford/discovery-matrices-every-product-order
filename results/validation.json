@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "quick": false,
+  "counts": {
+    "census_rows": 59880,
+    "independent_subset_matrices": 1045,
+    "independent_subset_entries": 15540,
+    "random_rows": 600,
+    "infinity_rows": 75,
+    "numeric_entries": 153
+  },
+  "elapsed_seconds": 11.536497958004475,
+  "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "implementation_sha256": "efef2888de699a72f8ab3a6ed8455a46e25eba5c29570efda389865b9a0c03b9",
+  "random_seed": 907138,
+  "census_alphabet": [
+    "0",
+    "1/2",
+    "1",
+    "2",
+    "7"
+  ],
+  "census_max_K": 9,
+  "independent_subset_max_K": 6,
+  "nonunimodal_regression": {
+    "inputs": [
+      "10",
+      "10",
+      "51/10",
+      "51/10",
+      "0"
+    ],
+    "r": 2,
+    "n": 2,
+    "raw_j0": "33001/1000",
+    "tail_size": 3
+  },
+  "certification_scope": "Exact rational cases listed; finite computation does not replace the theorem."
+}

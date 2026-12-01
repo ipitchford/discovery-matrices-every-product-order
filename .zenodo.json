@@ -1,0 +1,98 @@
+{
+ "title": "Linear-time discovery-matrix rows for every fixed product order",
+ "upload_type": "publication",
+ "publication_type": "preprint",
+ "description": "<p><strong>Unrefereed research candidate; follow-up to the Evidence Press release <em>Linear-time rows for quadratic e-value discovery matrices</em> (doi:10.5281/zenodo.24264048).</strong> Vovk and Wang's discovery matrices report, for every cut-off at once, how many of the most promising hypotheses in a large study are supported as real discoveries by e-values. When independent or sequential e-values are merged by averaging products of n of them (the elementary symmetric mean U<sub>n</sub>), the best known algorithm needed O(K<sup>2</sup>) operations per row for K hypotheses, and Vovk and Wang asked whether O(K) is possible. The earlier release answered this for n = 2 and for mixtures of a constant, U<sub>1</sub> and U<sub>2</sub>, and reduced higher orders to an unproved chord inequality for positive inputs.</p><p><strong>Results.</strong> For every fixed order n, a row costs O(nK) arithmetic operations and the whole matrix O(nK<sup>2</sup>), for all nonnegative inputs, zeros and infinite e-values included, with no conjecture needed. The key result is a degree-crossing theorem: inserting values between the upper and lower parts of a list cannot lower U<sub>n</sub> while raising U<sub>n&minus;1</sub>, provided the upper part has at least n&minus;1 entries; this threshold is sharp. The proof differentiates a real-rooted polynomial to equalise list lengths and then compares two single-crossing vectors by level-preserving transfers. The theorem makes the candidate arrays totally monotone, so the SMAWK matrix search applies. The method extends to every mixture c + &lambda;U<sub>n&minus;1</sub> + &mu;U<sub>n</sub> of adjacent orders, and fails for (9U<sub>1</sub> + U<sub>4</sub>)/10, where the search returns an entry that overstates the evidence.</p><p><strong>Limits.</strong> The chord inequality of the earlier release remains open. Which general mixtures work is open. Bounds count arithmetic operations; the exact mode is certified, the floating-point mode is not. The statistical reading needs independent or sequential e-values and an order and weights fixed in advance.</p><p><strong>Contents.</strong> The paper (LaTeX source and PDF) with its figure, two exact implementations in standard-library Python, five checking scripts with explicit checks and negative controls, two benchmark scripts, a figure script, all recorded outputs, the bibliography, a machine-readable index, a prior-art note, a research-gate record, a review summary, a replay receipt and SHA-256 sums.</p><p><strong>Assurance.</strong> Written proofs with exact computational checks. Internal AI-assisted review only: a combined Claude review panel in five roles, three proof audits, one revision round with extensions and a re-review; clean replays. No Astra/Codex review took place. This is not peer review, independent reproduction or formal verification. Creator: Anonymous. Text CC0-1.0; code MIT.</p>",
+ "creators": [
+  {
+   "name": "Anonymous"
+  }
+ ],
+ "access_right": "open",
+ "license": "cc-zero",
+ "version": "0.1.0-candidate",
+ "publication_date": "2026-12-01",
+ "keywords": [
+  "e-values",
+  "discovery matrices",
+  "closed testing",
+  "elementary symmetric means",
+  "total monotonicity",
+  "SMAWK",
+  "real-rooted polynomials",
+  "multiple testing"
+ ],
+ "notes": "Code (*.py, *.sh and the CI workflow) is MIT; prose, manuscript, figures, results and records are CC0-1.0.",
+ "related_identifiers": [
+  {
+   "identifier": "https://github.com/ipitchford/discovery-matrices-every-product-order/tree/v0.1.0-candidate",
+   "relation": "isSupplementTo",
+   "scheme": "url"
+  },
+  {
+   "identifier": "https://evidencepress.org/releases/discovery-matrices-every-product-order/",
+   "relation": "isDocumentedBy",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.5281/zenodo.24264048",
+   "relation": "continues",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1002/cjs.11833",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1214/22-sts874",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/bf01840359",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1137/1.9781611976465.88",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.7153/mia-08-55",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24264048",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "arXiv:2501.09015",
+   "relation": "references",
+   "scheme": "arxiv"
+  },
+  {
+   "identifier": "arXiv:2604.10986",
+   "relation": "references",
+   "scheme": "arxiv"
+  },
+  {
+   "identifier": "arXiv:2609.27465",
+   "relation": "references",
+   "scheme": "arxiv"
+  },
+  {
+   "identifier": "arXiv:2403.11767",
+   "relation": "references",
+   "scheme": "arxiv"
+  },
+  {
+   "identifier": "arXiv:2611.28708",
+   "relation": "references",
+   "scheme": "arxiv"
+  }
+ ]
+}

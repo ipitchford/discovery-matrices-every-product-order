@@ -1,0 +1,1 @@
+{'crossing_exact_checks': 47046, 'sharp_boundary_a_n_minus_1': 12726, 'sharp_counterfamilies_checked': 7, 'direct_closure_matrix_checks': 40, 'threshold_equality_checks': 2, 'failures': 0}

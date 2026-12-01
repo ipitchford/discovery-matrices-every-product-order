@@ -1,0 +1,257 @@
+{
+ "schemaVersion": "1.0",
+ "provenance": "Compiled 1 December 2026 for 0.1.0-candidate from the dated searches and source retrieval of the internal AI-assisted review (25 November 2026), refs.bib, PRIOR_ART.md, REVIEW_SUMMARY.md and the paper (Sections 1, 6, 8 and 9). It records scrutiny performed, not historical priority.",
+ "contributionMap": [
+  {
+   "claim": "For every fixed n, one row of the U_n discovery matrix costs O(nK) arithmetic operations and the matrix O(nK^2), zeros and infinite e-values included",
+   "unit": "statement",
+   "paperLocation": "Theorem 2.2, Section 4.4",
+   "searches": [
+    {
+     "date": "2026-11-25",
+     "corpus": "arXiv API (to 25 November 2026); Semantic Scholar citations of Vovk and Wang (2024); the Evidence Press corpus",
+     "query": "\"discovery matrix\"; \"discovery matrices\"; \"elementary symmetric mean\"; e-values AND \"closed testing\"; \"totally monotone\" AND symmetric; \"true discoveries\" AND e-values; citations of 10.1002/cjs.11833 (5 citing papers checked)"
+    },
+    {
+     "date": "2026-11-25",
+     "corpus": "the cited works, read: Vovk-Wang 2024 author text (Sections 7 and 9, Equation (5)), Vovk-Wang 2023 (arXiv 1912.13292v5), SMAWK (Algorithmica 1987), Chan (SODA 2021, Section 1), Pecaric-Wen-Wang-Lu (MIA 2005, Theorem 1), Hartog-Lei (arXiv 2501.09015v4), Dubey-Huo (arXiv 2604.10986v2, 2609.27465v1 in full), Vovk (arXiv 2403.11767v1, 2611.28708v1), the earlier Evidence Press release (doi:10.5281/zenodo.24264048)",
+     "query": "whether any work gives O(K) rows for U_n discovery matrices with n >= 3; prior insertion or crossing inequalities for elementary symmetric means; prior total-monotonicity arguments for closed testing"
+    }
+   ],
+   "closestPriorWork": "Vovk-Wang 2024 (O(K^2) rows, open problem in Section 9); earlier Evidence Press release (n = 2 proved; n >= 3 conditional on its Conjecture 8.1, positive inputs only)",
+   "verdict": "new-in-bounded-search",
+   "verdictNote": "n = 2 is credited to the earlier release and recovered by a different proof"
+  },
+  {
+   "claim": "Degree-crossing theorem: for separated A >= C >= B with |A| >= n-1, U_n(T) <= U_n(S) implies U_{n-1}(T) <= U_{n-1}(S); the threshold is sharp; it can be dropped when U_n(S) > 0",
+   "unit": "statement",
+   "paperLocation": "Theorem 3.2, Theorem 3.4, Remark 3.5",
+   "searches": [
+    {
+     "date": "2026-11-25",
+     "corpus": "arXiv API (to 25 November 2026); Semantic Scholar citations of Vovk and Wang (2024); the Evidence Press corpus",
+     "query": "\"discovery matrix\"; \"discovery matrices\"; \"elementary symmetric mean\"; e-values AND \"closed testing\"; \"totally monotone\" AND symmetric; \"true discoveries\" AND e-values; citations of 10.1002/cjs.11833 (5 citing papers checked)"
+    },
+    {
+     "date": "2026-11-25",
+     "corpus": "the cited works, read: Vovk-Wang 2024 author text (Sections 7 and 9, Equation (5)), Vovk-Wang 2023 (arXiv 1912.13292v5), SMAWK (Algorithmica 1987), Chan (SODA 2021, Section 1), Pecaric-Wen-Wang-Lu (MIA 2005, Theorem 1), Hartog-Lei (arXiv 2501.09015v4), Dubey-Huo (arXiv 2604.10986v2, 2609.27465v1 in full), Vovk (arXiv 2403.11767v1, 2611.28708v1), the earlier Evidence Press release (doi:10.5281/zenodo.24264048)",
+     "query": "whether any work gives O(K) rows for U_n discovery matrices with n >= 3; prior insertion or crossing inequalities for elementary symmetric means; prior total-monotonicity arguments for closed testing"
+    }
+   ],
+   "closestPriorWork": "Pecaric-Wen-Wang-Lu (generalised Maclaurin inequalities, different hypotheses); earlier release Proposition 8.2 (the same implication derived from the unproved chord inequality)",
+   "verdict": "new-in-bounded-search",
+   "verdictNote": "proves the implication without the chord inequality"
+  },
+  {
+   "claim": "Derivative interlacing to equalise list lengths, then level-preserving pair transfers between single-crossing vectors",
+   "unit": "method",
+   "paperLocation": "Lemma 3.3, Section 3.2",
+   "searches": [
+    {
+     "date": "2026-11-25",
+     "corpus": "arXiv API (to 25 November 2026); Semantic Scholar citations of Vovk and Wang (2024); the Evidence Press corpus",
+     "query": "\"discovery matrix\"; \"discovery matrices\"; \"elementary symmetric mean\"; e-values AND \"closed testing\"; \"totally monotone\" AND symmetric; \"true discoveries\" AND e-values; citations of 10.1002/cjs.11833 (5 citing papers checked)"
+    },
+    {
+     "date": "2026-11-25",
+     "corpus": "the cited works, read: Vovk-Wang 2024 author text (Sections 7 and 9, Equation (5)), Vovk-Wang 2023 (arXiv 1912.13292v5), SMAWK (Algorithmica 1987), Chan (SODA 2021, Section 1), Pecaric-Wen-Wang-Lu (MIA 2005, Theorem 1), Hartog-Lei (arXiv 2501.09015v4), Dubey-Huo (arXiv 2604.10986v2, 2609.27465v1 in full), Vovk (arXiv 2403.11767v1, 2611.28708v1), the earlier Evidence Press release (doi:10.5281/zenodo.24264048)",
+     "query": "whether any work gives O(K) rows for U_n discovery matrices with n >= 3; prior insertion or crossing inequalities for elementary symmetric means; prior total-monotonicity arguments for closed testing"
+    }
+   ],
+   "closestPriorWork": "Rolle interlacing and Newton inequalities are classical",
+   "verdict": "partially-known-cited",
+   "verdictNote": "the classical tools are standard; their combination for this comparison is new within the searches"
+  },
+  {
+   "claim": "Tail-indexed and total-length candidate arrays are totally monotone, so SMAWK finds all row minima",
+   "unit": "statement",
+   "paperLocation": "Theorems 4.1 and 4.2, Lemma 4.3",
+   "searches": [
+    {
+     "date": "2026-11-25",
+     "corpus": "arXiv API (to 25 November 2026); Semantic Scholar citations of Vovk and Wang (2024); the Evidence Press corpus",
+     "query": "\"discovery matrix\"; \"discovery matrices\"; \"elementary symmetric mean\"; e-values AND \"closed testing\"; \"totally monotone\" AND symmetric; \"true discoveries\" AND e-values; citations of 10.1002/cjs.11833 (5 citing papers checked)"
+    },
+    {
+     "date": "2026-11-25",
+     "corpus": "the cited works, read: Vovk-Wang 2024 author text (Sections 7 and 9, Equation (5)), Vovk-Wang 2023 (arXiv 1912.13292v5), SMAWK (Algorithmica 1987), Chan (SODA 2021, Section 1), Pecaric-Wen-Wang-Lu (MIA 2005, Theorem 1), Hartog-Lei (arXiv 2501.09015v4), Dubey-Huo (arXiv 2604.10986v2, 2609.27465v1 in full), Vovk (arXiv 2403.11767v1, 2611.28708v1), the earlier Evidence Press release (doi:10.5281/zenodo.24264048)",
+     "query": "whether any work gives O(K) rows for U_n discovery matrices with n >= 3; prior insertion or crossing inequalities for elementary symmetric means; prior total-monotonicity arguments for closed testing"
+    }
+   ],
+   "closestPriorWork": "SMAWK (Aggarwal et al.); Hartog-Lei Lemma G.1 (monotone tail index for the arithmetic mean); earlier release for n = 2",
+   "verdict": "partially-known-cited",
+   "verdictNote": "SMAWK used as a black box; total monotonicity for n >= 3 new"
+  },
+  {
+   "claim": "Every mixture c + lambda U_{n-1} + mu U_n of adjacent orders works; (9U_1 + U_4)/10 does not (SMAWK returns an anti-conservative entry)",
+   "unit": "statement",
+   "paperLocation": "Theorem 5.1, Proposition 5.2",
+   "searches": [
+    {
+     "date": "2026-11-25",
+     "corpus": "arXiv API (to 25 November 2026); Semantic Scholar citations of Vovk and Wang (2024); the Evidence Press corpus",
+     "query": "\"discovery matrix\"; \"discovery matrices\"; \"elementary symmetric mean\"; e-values AND \"closed testing\"; \"totally monotone\" AND symmetric; \"true discoveries\" AND e-values; citations of 10.1002/cjs.11833 (5 citing papers checked)"
+    },
+    {
+     "date": "2026-11-25",
+     "corpus": "the cited works, read: Vovk-Wang 2024 author text (Sections 7 and 9, Equation (5)), Vovk-Wang 2023 (arXiv 1912.13292v5), SMAWK (Algorithmica 1987), Chan (SODA 2021, Section 1), Pecaric-Wen-Wang-Lu (MIA 2005, Theorem 1), Hartog-Lei (arXiv 2501.09015v4), Dubey-Huo (arXiv 2604.10986v2, 2609.27465v1 in full), Vovk (arXiv 2403.11767v1, 2611.28708v1), the earlier Evidence Press release (doi:10.5281/zenodo.24264048)",
+     "query": "whether any work gives O(K) rows for U_n discovery matrices with n >= 3; prior insertion or crossing inequalities for elementary symmetric means; prior total-monotonicity arguments for closed testing"
+    }
+   ],
+   "closestPriorWork": "earlier release (c + aU_1 + bU_2)",
+   "verdict": "new-in-bounded-search",
+   "verdictNote": "generalises the earlier mixtures; the counterexample is exact"
+  }
+ ],
+ "sourcesReadInFull": [
+  {
+   "citation": "Vovk, V. and Wang, R., True and false discoveries with independent and sequential e-values, Canadian Journal of Statistics 52 (2024) e11833",
+   "usedFor": "problem statement, U_n merging, reduction, open problem",
+   "readWhat": "author text: Sections 7 and 9, Equation (5)",
+   "evidenceLocator": "https://doi.org/10.1002/cjs.11833",
+   "date": "2026-11-25"
+  },
+  {
+   "citation": "Vovk, V. and Wang, R., Confidence and discoveries with e-values, Statistical Science 38 (2023) 329-354",
+   "usedFor": "discovery matrices; arithmetic-mean algorithm",
+   "readWhat": "arXiv version 1912.13292v5",
+   "evidenceLocator": "https://doi.org/10.1214/22-STS874",
+   "date": "2026-11-25"
+  },
+  {
+   "citation": "Anonymous, Linear-time rows for quadratic e-value discovery matrices, Evidence Press 0.1.0-candidate",
+   "usedFor": "n = 2, mixtures, Conjecture 8.1, Proposition 8.2, Theorem 8.3",
+   "readWhat": "release manuscript Sections 2-5 and 8",
+   "evidenceLocator": "https://doi.org/10.5281/zenodo.24264048",
+   "date": "2026-11-25"
+  },
+  {
+   "citation": "Aggarwal, A., Klawe, M. M., Moran, S., Shor, P. and Wilber, R., Algorithmica 2 (1987) 195-208",
+   "usedFor": "SMAWK theorem",
+   "readWhat": "theorem statement used as a black box",
+   "evidenceLocator": "https://doi.org/10.1007/BF01840359",
+   "date": "2026-11-25"
+  },
+  {
+   "citation": "Chan, T. M., SODA 2021, 1465-1482",
+   "usedFor": "partial matrices, filling with large values",
+   "readWhat": "Section 1",
+   "evidenceLocator": "https://doi.org/10.1137/1.9781611976465.88",
+   "date": "2026-11-25"
+  },
+  {
+   "citation": "Pecaric, J., Wen, J., Wang, W.-L. and Lu, T., Mathematical Inequalities and Applications 8 (2005) 583-598",
+   "usedFor": "comparison with generalised Maclaurin inequalities",
+   "readWhat": "Theorem 1 and its hypotheses",
+   "evidenceLocator": "https://doi.org/10.7153/mia-08-55",
+   "date": "2026-11-25"
+  },
+  {
+   "citation": "Hartog, W. and Lei, L., Family-wise error rate control with e-values, arXiv:2501.09015v4",
+   "usedFor": "closest antecedent of total monotonicity",
+   "readWhat": "Lemma G.1, Algorithm 5",
+   "evidenceLocator": "https://arxiv.org/abs/2501.09015v4",
+   "date": "2026-11-25"
+  },
+  {
+   "citation": "Dubey, P. and Huo, X., arXiv:2604.10986v2 and arXiv:2609.27465v1",
+   "usedFor": "related uses of elementary symmetric polynomials",
+   "readWhat": "whole arXiv versions; Section 3.4 of 2609.27465",
+   "evidenceLocator": "https://arxiv.org/abs/2609.27465v1",
+   "date": "2026-11-25"
+  },
+  {
+   "citation": "Vovk, V., arXiv:2403.11767v1 and arXiv:2611.28708v1",
+   "usedFor": "use of (U_1+U_2)/2; closed eBH frontier",
+   "readWhat": "whole arXiv versions",
+   "evidenceLocator": "https://arxiv.org/abs/2611.28708v1",
+   "date": "2026-11-25"
+  }
+ ],
+ "limitationTriage": [
+  {
+   "limitation": "The chord inequality (earlier release, Conjecture 8.1) is not proved",
+   "closingQuestion": "Is the chord inequality true?",
+   "triedOrSearched": "a proof attempt by single crossing; an exact example shows single crossing alone is insufficient; 5,907 configurations with no negative value",
+   "estimatedCost": "new research",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "open question 1 in Section 9",
+   "whyNotClosedNow": "open question 1 in Section 9"
+  },
+  {
+   "limitation": "Which general mixtures have totally monotone arrays is unknown",
+   "closingQuestion": "Which mixtures sum_k w_k U_k work?",
+   "triedOrSearched": "adjacent orders proved; (9U_1+U_4)/10 fails; gap-2 mixtures 156,729 comparisons without violation",
+   "estimatedCost": "new research",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "open question 2 in Section 9",
+   "whyNotClosedNow": "open question 2 in Section 9"
+  },
+  {
+   "limitation": "Floating-point mode not certified",
+   "closingQuestion": "Can a certified floating-point mode be given?",
+   "triedOrSearched": "exact mode certified; overflow note in the paper",
+   "estimatedCost": "days",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "open question 4 in Section 9",
+   "whyNotClosedNow": "open question 4 in Section 9"
+  },
+  {
+   "limitation": "Best dependence on n when n grows with K",
+   "closingQuestion": "Is O(nK) optimal in n?",
+   "triedOrSearched": "O(nK) total-length method; O(n^2 K) rectangular variant",
+   "estimatedCost": "new research",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "open question 3 in Section 9",
+   "whyNotClosedNow": "open question 3 in Section 9"
+  },
+  {
+   "limitation": "Scripts must fail under python -O",
+   "closingQuestion": "Do the checks survive optimisation?",
+   "triedOrSearched": "explicit checks; leftmost-tie SMAWK mutant and chord control as negative controls; run_checks.sh under -O",
+   "estimatedCost": "hours",
+   "cheap": true,
+   "decision": "CLOSED",
+   "reasonOpen": "",
+   "whyNotClosedNow": ""
+  },
+  {
+   "limitation": "Statistical validity assumptions",
+   "closingQuestion": "Is the statistical object unchanged?",
+   "triedOrSearched": "Section 7 proves the computed matrix equals the subset-closure definition; 1,045 matrices checked",
+   "estimatedCost": "hours",
+   "cheap": true,
+   "decision": "CLOSED",
+   "reasonOpen": "",
+   "whyNotClosedNow": ""
+  },
+  {
+   "limitation": "Literature search of limited scope",
+   "closingQuestion": "Would a wider search change attribution?",
+   "triedOrSearched": "arXiv phrase searches, Semantic Scholar citations, all cited works read",
+   "estimatedCost": "library time",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "priority claimed only within the searches",
+   "whyNotClosedNow": "priority claimed only within the searches"
+  }
+ ],
+ "extensionScout": {
+  "by": "the internal review and the lead",
+  "date": "2026-11-25",
+  "proposals": [
+   "extend to mixtures beyond n = 2",
+   "strengthen the positive-input case to the condition U_n(S) > 0",
+   "prove the chord inequality"
+  ],
+  "actions": [
+   "done: Theorem 5.1 (adjacent orders) and Proposition 5.2 (counterexample)",
+   "done: Theorem 3.4",
+   "attempted, not landed; stated as open"
+  ]
+ }
+}

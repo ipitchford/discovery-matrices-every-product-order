@@ -1,0 +1,163 @@
+{
+  "mode": "float (uncertified)",
+  "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "degrees": [
+    8,
+    16,
+    32,
+    64
+  ],
+  "input": "descending 10**Uniform(-1.5,1.5), Random(20261115+K)",
+  "timing_replicates": 1,
+  "baseline": "all core/tail candidates; not a wall-time comparison",
+  "records": [
+    {
+      "scope": "one_row",
+      "K": 128,
+      "n": 8,
+      "r": 64,
+      "oracle_evaluations": 378,
+      "oracle_requests": 984,
+      "comparisons": 566,
+      "prefix_updates": 968,
+      "exhaustive_candidates": 4160,
+      "seconds": 0.0007390829996438697
+    },
+    {
+      "scope": "one_row",
+      "K": 128,
+      "n": 16,
+      "r": 64,
+      "oracle_evaluations": 471,
+      "oracle_requests": 1048,
+      "comparisons": 644,
+      "prefix_updates": 1808,
+      "exhaustive_candidates": 4160,
+      "seconds": 0.0009465840048505925
+    },
+    {
+      "scope": "one_row",
+      "K": 128,
+      "n": 32,
+      "r": 64,
+      "oracle_evaluations": 866,
+      "oracle_requests": 1362,
+      "comparisons": 989,
+      "prefix_updates": 3104,
+      "exhaustive_candidates": 4160,
+      "seconds": 0.001338500005658716
+    },
+    {
+      "scope": "one_row",
+      "K": 128,
+      "n": 64,
+      "r": 64,
+      "oracle_evaluations": 2490,
+      "oracle_requests": 2758,
+      "comparisons": 2447,
+      "prefix_updates": 4160,
+      "exhaustive_candidates": 4160,
+      "seconds": 0.0021214169973973185
+    },
+    {
+      "scope": "one_row",
+      "K": 512,
+      "n": 8,
+      "r": 256,
+      "oracle_evaluations": 1495,
+      "oracle_requests": 4014,
+      "comparisons": 2272,
+      "prefix_updates": 4040,
+      "exhaustive_candidates": 65792,
+      "seconds": 0.0028935839945916086
+    },
+    {
+      "scope": "one_row",
+      "K": 512,
+      "n": 16,
+      "r": 256,
+      "oracle_evaluations": 1592,
+      "oracle_requests": 4106,
+      "comparisons": 2364,
+      "prefix_updates": 7952,
+      "exhaustive_candidates": 65792,
+      "seconds": 0.005448500000056811
+    },
+    {
+      "scope": "one_row",
+      "K": 512,
+      "n": 32,
+      "r": 256,
+      "oracle_evaluations": 1958,
+      "oracle_requests": 4422,
+      "comparisons": 2710,
+      "prefix_updates": 15392,
+      "exhaustive_candidates": 65792,
+      "seconds": 0.006024209003953729
+    },
+    {
+      "scope": "one_row",
+      "K": 512,
+      "n": 64,
+      "r": 256,
+      "oracle_evaluations": 3494,
+      "oracle_requests": 5818,
+      "comparisons": 4168,
+      "prefix_updates": 28736,
+      "exhaustive_candidates": 65792,
+      "seconds": 0.010273166000843048
+    },
+    {
+      "scope": "one_row",
+      "K": 1024,
+      "n": 8,
+      "r": 512,
+      "oracle_evaluations": 3014,
+      "oracle_requests": 8091,
+      "comparisons": 4566,
+      "prefix_updates": 8136,
+      "exhaustive_candidates": 262656,
+      "seconds": 0.006030208998708986
+    },
+    {
+      "scope": "one_row",
+      "K": 1024,
+      "n": 16,
+      "r": 512,
+      "oracle_evaluations": 3114,
+      "oracle_requests": 8187,
+      "comparisons": 4660,
+      "prefix_updates": 16144,
+      "exhaustive_candidates": 262656,
+      "seconds": 0.008364834000531118
+    },
+    {
+      "scope": "one_row",
+      "K": 1024,
+      "n": 32,
+      "r": 512,
+      "oracle_evaluations": 3480,
+      "oracle_requests": 8511,
+      "comparisons": 5010,
+      "prefix_updates": 31776,
+      "exhaustive_candidates": 262656,
+      "seconds": 0.012976707999769133
+    },
+    {
+      "scope": "one_row",
+      "K": 1024,
+      "n": 64,
+      "r": 512,
+      "oracle_evaluations": 4986,
+      "oracle_requests": 9907,
+      "comparisons": 6468,
+      "prefix_updates": 61504,
+      "exhaustive_candidates": 262656,
+      "seconds": 0.02231904200016288
+    }
+  ],
+  "method": "cardinality-indexed O(nK) row algorithm",
+  "shared_implementation_sha256": "efef2888de699a72f8ab3a6ed8455a46e25eba5c29570efda389865b9a0c03b9",
+  "implementation_sha256": "7f1a5edaaaf6eed2e832500e6deccc28575133ccac2a91ef30cde0252c841b2c"
+}

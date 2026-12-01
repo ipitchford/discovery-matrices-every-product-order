@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using these metadata."
+type: software
+title: "Linear-time discovery-matrix rows for every fixed product order"
+abstract: "Unrefereed research candidate; follow-up to the Evidence Press release doi:10.5281/zenodo.24264048. For every fixed order n, a row of the Vovk-Wang discovery matrix for the elementary symmetric mean U_n of independent or sequential e-values costs O(nK) arithmetic operations and the whole matrix O(nK^2), for all nonnegative inputs including zeros and infinite values, with no conjecture needed. The key result is a degree-crossing theorem for elementary symmetric means with a sharp size threshold; it makes the candidate arrays totally monotone, so SMAWK applies. The method extends to mixtures of two adjacent orders and fails for (9U_1+U_4)/10. The chord inequality of the earlier release remains open; the floating-point mode is not certified."
+authors:
+  - name: "Anonymous"
+version: "0.1.0-candidate"
+date-released: "2026-12-01"
+doi: "10.5281/zenodo.24727669"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24727669"
+    description: "This version"
+  - type: doi
+    value: "10.5281/zenodo.24727668"
+    description: "All versions (concept DOI)"
+  - type: doi
+    value: "10.5281/zenodo.24264048"
+    description: "Earlier Evidence Press release continued by this work"
+repository-code: "https://github.com/ipitchford/discovery-matrices-every-product-order"
+url: "https://evidencepress.org/releases/discovery-matrices-every-product-order/"
+license: CC0-1.0
+keywords:
+  - e-values
+  - discovery matrices
+  - elementary symmetric means
+  - total monotonicity
+  - SMAWK
+preferred-citation:
+  type: article
+  title: "Linear-time discovery-matrix rows for every fixed product order"
+  authors:
+    - name: "Anonymous"
+  year: 2026
+  doi: "10.5281/zenodo.24727669"
+  publisher:
+    name: "Zenodo"
+  notes: "Version 0.1.0-candidate; unrefereed"

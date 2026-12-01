@@ -1,0 +1,15 @@
+Release replay environment (1 December 2026, macOS arm64 host)
+Interpreter (printed inside the run, not assumed): `uv run --python 3.12` resolved to CPython 3.14.7 through a local
+shim. This matches the candidate run. The implementations and checks use only the Python standard library (3.10+);
+the figure script needs matplotlib 3.10.8 (requirements.txt). No compiler. Working directory: package root.
+Flags: python3 -E -s -B -O for every checking program (run_checks.sh). `-I` is not used because the scripts import
+their sibling modules from code/.
+Run times on one CPU: run_checks.sh about one minute in all (validate.py and validate_cardinality.py about 12 s each,
+extensions.py about 30 s). No unseeded random numbers: random cases use fixed seeds.
+GitHub CI: ubuntu-latest, actions/setup-python 3.12. Job "exact" (blocking): manifest; run_checks.sh in a fresh copy;
+comparison with the shipped outputs. Job "benchmarks" (non-blocking): both benchmark scripts; evaluation counts
+compared, timings not compared.
+Comparison policy: all correctness outputs are exact (Fractions and integers), so no float tolerance is needed.
+crossing_validation.json and boundary_validation.txt must be byte-identical; validation*.json/.stdout and
+extensions.json/.stdout must be identical after removing the "elapsed_seconds" (run time) line. Benchmark records
+must agree in every field except "seconds"; the "python" and "platform" fields of benchmark JSON are not compared.

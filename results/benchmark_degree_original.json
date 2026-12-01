@@ -1,0 +1,161 @@
+{
+  "mode": "float (uncertified)",
+  "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "degrees": [
+    8,
+    16,
+    32,
+    64
+  ],
+  "implementation_sha256": "efef2888de699a72f8ab3a6ed8455a46e25eba5c29570efda389865b9a0c03b9",
+  "input": "descending 10**Uniform(-1.5,1.5), Random(20261115+K)",
+  "timing_replicates": 1,
+  "baseline": "all core/tail candidates; not a wall-time comparison",
+  "records": [
+    {
+      "scope": "one_row",
+      "K": 128,
+      "n": 8,
+      "r": 64,
+      "oracle_evaluations": 671,
+      "oracle_requests": 892,
+      "comparisons": 629,
+      "prefix_updates": 968,
+      "exhaustive_candidates": 4160,
+      "seconds": 0.0009247499983757734
+    },
+    {
+      "scope": "one_row",
+      "K": 128,
+      "n": 16,
+      "r": 64,
+      "oracle_evaluations": 1163,
+      "oracle_requests": 1355,
+      "comparisons": 1111,
+      "prefix_updates": 1808,
+      "exhaustive_candidates": 4160,
+      "seconds": 0.0015086670027812943
+    },
+    {
+      "scope": "one_row",
+      "K": 128,
+      "n": 32,
+      "r": 64,
+      "oracle_evaluations": 2147,
+      "oracle_requests": 2319,
+      "comparisons": 2097,
+      "prefix_updates": 3104,
+      "exhaustive_candidates": 4160,
+      "seconds": 0.004508042002271395
+    },
+    {
+      "scope": "one_row",
+      "K": 128,
+      "n": 64,
+      "r": 64,
+      "oracle_evaluations": 4160,
+      "oracle_requests": 4288,
+      "comparisons": 4096,
+      "prefix_updates": 4160,
+      "exhaustive_candidates": 4160,
+      "seconds": 0.005852709000464529
+    },
+    {
+      "scope": "one_row",
+      "K": 512,
+      "n": 8,
+      "r": 256,
+      "oracle_evaluations": 2777,
+      "oracle_requests": 3750,
+      "comparisons": 2623,
+      "prefix_updates": 4040,
+      "exhaustive_candidates": 65792,
+      "seconds": 0.003209499998774845
+    },
+    {
+      "scope": "one_row",
+      "K": 512,
+      "n": 16,
+      "r": 256,
+      "oracle_evaluations": 4806,
+      "oracle_requests": 5736,
+      "comparisons": 4635,
+      "prefix_updates": 7952,
+      "exhaustive_candidates": 65792,
+      "seconds": 0.006863083995995112
+    },
+    {
+      "scope": "one_row",
+      "K": 512,
+      "n": 32,
+      "r": 256,
+      "oracle_evaluations": 8850,
+      "oracle_requests": 9730,
+      "comparisons": 8672,
+      "prefix_updates": 15392,
+      "exhaustive_candidates": 65792,
+      "seconds": 0.01686570799938636
+    },
+    {
+      "scope": "one_row",
+      "K": 512,
+      "n": 64,
+      "r": 256,
+      "oracle_evaluations": 16968,
+      "oracle_requests": 17777,
+      "comparisons": 16774,
+      "prefix_updates": 28736,
+      "exhaustive_candidates": 65792,
+      "seconds": 0.04631345799862174
+    },
+    {
+      "scope": "one_row",
+      "K": 1024,
+      "n": 8,
+      "r": 512,
+      "oracle_evaluations": 5686,
+      "oracle_requests": 7702,
+      "comparisons": 5362,
+      "prefix_updates": 8136,
+      "exhaustive_candidates": 262656,
+      "seconds": 0.006877540996356402
+    },
+    {
+      "scope": "one_row",
+      "K": 1024,
+      "n": 16,
+      "r": 512,
+      "oracle_evaluations": 9749,
+      "oracle_requests": 11721,
+      "comparisons": 9414,
+      "prefix_updates": 16144,
+      "exhaustive_candidates": 262656,
+      "seconds": 0.014081291999900714
+    },
+    {
+      "scope": "one_row",
+      "K": 1024,
+      "n": 32,
+      "r": 512,
+      "oracle_evaluations": 17875,
+      "oracle_requests": 19769,
+      "comparisons": 17526,
+      "prefix_updates": 31776,
+      "exhaustive_candidates": 262656,
+      "seconds": 0.03529812499618856
+    },
+    {
+      "scope": "one_row",
+      "K": 1024,
+      "n": 64,
+      "r": 512,
+      "oracle_evaluations": 34187,
+      "oracle_requests": 35984,
+      "comparisons": 33807,
+      "prefix_updates": 61504,
+      "exhaustive_candidates": 262656,
+      "seconds": 0.10126345900062006
+    }
+  ]
+}

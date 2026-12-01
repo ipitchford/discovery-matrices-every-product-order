@@ -1,0 +1,3 @@
+# Standard library only for the implementations and exact checks (Python 3.10+).
+# The figure script additionally needs:
+matplotlib==3.10.8
