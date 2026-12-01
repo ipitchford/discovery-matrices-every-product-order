@@ -88,7 +88,7 @@ uv run --python 3.12 --with matplotlib==3.10.8 python3 -E -s -B code/make_figure
 ```
 
 `run_checks.sh` rewrites the five exact-check outputs in `results/`; they must match the shipped files except for the
-`elapsed_seconds` field. Every check is explicit (no `assert`), so the scripts stay active under `python -O`.
+`elapsed_seconds` (run time) and `python` (interpreter version) fields. Every check is explicit (no `assert`), so the scripts stay active under `python -O`.
 Use `-E -s` rather than `-I`: the scripts import their sibling modules. Benchmark evaluation counts are deterministic;
 timings are not compared. GitHub CI reruns the exact checks on every push (blocking) and the benchmarks
 (non-blocking).

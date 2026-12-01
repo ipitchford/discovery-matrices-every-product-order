@@ -24,11 +24,11 @@ jobs:
           python3 -c 'import sys; print(sys.version)'
           PY=python3 sh code/run_checks.sh | tee run_checks.out
           grep -qx "ALL EXACT CHECKS PASSED" run_checks.out
-          # Exact outputs (Fractions and integers) compare exactly; only the run-time field "elapsed_seconds" is excluded.
+          # Exact outputs (Fractions and integers) compare exactly; only the run-time ("elapsed_seconds") and interpreter ("python") lines are excluded.
           G="$GITHUB_WORKSPACE/results"
           for f in crossing_validation.json boundary_validation.txt; do cmp "$G/$f" "results/$f"; done
           for f in validation.json validation.stdout validation_cardinality.json validation_cardinality.stdout extensions.json extensions.stdout; do
-            diff <(grep -v '"elapsed_seconds"' "$G/$f") <(grep -v '"elapsed_seconds"' "results/$f")
+            diff <(grep -vE '"(elapsed_seconds|python)"' "$G/$f") <(grep -vE '"(elapsed_seconds|python)"' "results/$f")
           done
           echo "all exact outputs match"
       - name: Working tree unchanged

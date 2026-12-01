@@ -11,5 +11,6 @@ comparison with the shipped outputs. Job "benchmarks" (non-blocking): both bench
 compared, timings not compared.
 Comparison policy: all correctness outputs are exact (Fractions and integers), so no float tolerance is needed.
 crossing_validation.json and boundary_validation.txt must be byte-identical; validation*.json/.stdout and
-extensions.json/.stdout must be identical after removing the "elapsed_seconds" (run time) line. Benchmark records
+extensions.json/.stdout must be identical after removing the "elapsed_seconds" (run time) and "python" (interpreter
+version) lines; locally, with the same interpreter, only elapsed_seconds differed. Benchmark records
 must agree in every field except "seconds"; the "python" and "platform" fields of benchmark JSON are not compared.
